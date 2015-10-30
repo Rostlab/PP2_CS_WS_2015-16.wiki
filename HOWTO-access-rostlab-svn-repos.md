@@ -1,4 +1,4 @@
-Every student should have received a rostlab student account. If not, please create an issue for it.
+Every student should have received (or had already) a rostlab student account. If not, please create an issue for it and assign to @jmcejuela
 
 With those credentials you can ssh-login on the student cluster (example `ssh <yourUsername>@i12k-biolab01.informatik.tu-muenchen.de`)
 
