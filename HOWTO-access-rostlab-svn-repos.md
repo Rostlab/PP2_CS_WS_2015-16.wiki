@@ -19,3 +19,23 @@ These are the so far accessible repository names:
 * `SomeNA`
 * **TMSEG** -- **Note**: sorry, we still couldn't find the repository. Searching...
 * `reprof` -- **Note**: so far work with this until we find or in case we don't find at all `PROFsec`. Also compare the svn repository with the git one (https://github.com/martin-steinegger/reprof). If the code bases are the same or even if the git one is more recent, you're in luck and you just can copy that one.
+
+## Troubleshooting
+
+Possible issues you may encounter and how to resolve them:
+
+* **cannot set LC_CTYPE locale**:
+
+```
+svnserve: warning: cannot set LC_CTYPE locale
+svnserve: warning: environment variable LC_CTYPE is UTF-8
+svnserve: warning: please check that your locale name is correct
+```
+
+For me this work (Unix): `export LC_ALL=C` (you can put it in your `.bashrc` file). More info on this [stackoverflow question](http://stackoverflow.com/questions/11300633/svn-cannot-set-lc-ctype-locale)
+
+* **ssh prompts you the password twice**: for me even with the correct password, the first time I type it in I get rejected. The second time it works... Whatever.
+
+* **Killed by signal 15.**: despite the access actually working, you may still get that weird apparent error. [See this for how to fix it](http://serverfault.com/questions/120886/i-get-killed-by-signal-15-when-im-using-svn)
+
+_In case you encounter other problems, please share your solutions_ 
