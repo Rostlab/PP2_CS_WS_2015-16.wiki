@@ -17,8 +17,10 @@ These are the so far accessible repository names:
 * `MD`
 * `metastudent` -- **Note**: we're still trying to find the data repositories (should be `metastudent-data` and `metastudent-data-2`
 * `SomeNA`
-* `TMSEG` -- Already on git! [See this repo](https://rostlab.org/owiki/index.php/Tmseg) and [rostlab's open wiki page](https://rostlab.org/owiki/index.php/Tmseg)
+* `TMSEG` -- Already on github! [See this repo](https://rostlab.org/owiki/index.php/Tmseg) and [rostlab's open wiki page](https://rostlab.org/owiki/index.php/Tmseg)
 * `reprof` -- **Note**: so far work with this until we find or in case we don't find at all `PROFsec`. Also compare the svn repository with the git one (https://github.com/martin-steinegger/reprof). If the code bases are the same or even if the git one is more recent, you're in luck and you just can copy that one.
+
+_--> Beware of googling your packages and searching more info on the rostlab open wiki or PredictProtein.org_
 
 ## Troubleshooting
 
