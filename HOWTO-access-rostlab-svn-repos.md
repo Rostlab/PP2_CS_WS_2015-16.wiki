@@ -19,6 +19,7 @@ These are the so far accessible repository names:
 * `SomeNA`
 * `TMSEG` -- Already on github! [See this repo](https://rostlab.org/owiki/index.php/Tmseg) and [rostlab's open wiki page](https://rostlab.org/owiki/index.php/Tmseg)
 * `reprof` -- **Note**: so far work with this until we find or in case we don't find at all `PROFsec`. Also compare the svn repository with the git one (https://github.com/martin-steinegger/reprof). If the code bases are the same or even if the git one is more recent, you're in luck and you just can copy that one.
+* `ConSurf` -- This tool in particular is not ours. We will move it anyway because it's useful for Rostlab and the original authors may be thankful. I don't know where the code is. You must research that. Start here [ConSurver Server](http://consurf.tau.ac.il/). If you don't find the original source code repository, please let me know: @jmcejuela
 
 _--> Beware of googling your packages and searching more info on the rostlab open wiki or PredictProtein.org_
 
